@@ -1,0 +1,45 @@
+{
+  "name": "@gorelevant/telemetry",
+  "version": "0.1.0",
+  "description": "Reports AI crawler visits and human page views from your Node.js or Next.js server to Relevant. Zero dependencies, never blocks your app.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js",
+    "./node": "./src/node.js",
+    "./next": "./src/next.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gorelevant-ai/telemetry.git"
+  },
+  "homepage": "https://github.com/gorelevant-ai/telemetry#readme",
+  "bugs": {
+    "url": "https://github.com/gorelevant-ai/telemetry/issues"
+  },
+  "keywords": [
+    "relevant",
+    "geo",
+    "ai-crawlers",
+    "gptbot",
+    "telemetry",
+    "express",
+    "nextjs",
+    "middleware"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {}
+}
