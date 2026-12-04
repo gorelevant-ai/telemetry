@@ -99,3 +99,10 @@ Apache-2.0. See [LICENSE](LICENSE).
 ## Questions and issues
 
 Open an issue in this repository, or write to hello@gorelevant.ai.
+
+## Releasing
+
+1. Change `version` in `package.json` and commit.
+2. Tag the commit with the same version and push the tag: `git tag v0.1.1 && git push origin main v0.1.1`.
+3. The "Publish to npm" workflow runs the tests and publishes. It stores no npm token: npm trusts this
+   repository's `publish.yml` workflow (package Settings, Trusted Publisher, on npmjs.com).
