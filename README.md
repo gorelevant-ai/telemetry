@@ -1,4 +1,4 @@
-# @gorelevant/telemetry
+# @relevant-ai/telemetry
 
 Reports which AI crawlers (GPTBot, ClaudeBot, PerplexityBot and the rest) and which people visit your site to
 [Relevant](https://gorelevant.ai), from your own server. Zero dependencies. It never delays a response and never
@@ -7,7 +7,7 @@ breaks your app: reports are queued when a response finishes and sent in the bac
 ## Install
 
 ```bash
-npm install @gorelevant/telemetry
+npm install @relevant-ai/telemetry
 ```
 
 If the package is not on npm yet, install it straight from this repository:
@@ -43,7 +43,7 @@ shown once. Keep it secret (an environment variable, never in browser code).
 
 ```js
 import express from "express";
-import { relevantMiddleware } from "@gorelevant/telemetry/node";
+import { relevantMiddleware } from "@relevant-ai/telemetry/node";
 
 const app = express();
 // trustProxy: how many proxies (load balancer, CDN) sit in front of this server. Leave it out when none do.
@@ -62,7 +62,7 @@ Settings > Integrations; until then every crawler it reports is shown as claimed
 ## Next.js (middleware.ts)
 
 ```ts
-import { withRelevant } from "@gorelevant/telemetry/next";
+import { withRelevant } from "@relevant-ai/telemetry/next";
 
 export default withRelevant({ key: process.env.RELEVANT_TELEMETRY_KEY });
 // or wrap your own middleware: export default withRelevant({ key }, myMiddleware);

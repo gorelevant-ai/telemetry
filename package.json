@@ -1,5 +1,5 @@
 {
-  "name": "@gorelevant/telemetry",
+  "name": "@relevant-ai/telemetry",
   "version": "0.1.0",
   "description": "Reports AI crawler visits and human page views from your Node.js or Next.js server to Relevant. Zero dependencies, never blocks your app.",
   "license": "Apache-2.0",
